@@ -2,9 +2,9 @@ name: CI
 
 on:
   push:
-    branches: [master, "1*.0"]
+    branches: [master, "1*.0", "2*.0"]
   pull_request:
-    branches: [master, "1*.0"]
+    branches: [master, "1*.0", "2*.0"]
 
 jobs:
   lint:

@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.2] - 2026-12-29
+
 ### Fixed
 - **`fake_models:` teardown no longer warns when a test ends with an unflushed `write()`.**
   `_unload_fake_models` called `env.invalidate_all(flush=False)`, which only empties
